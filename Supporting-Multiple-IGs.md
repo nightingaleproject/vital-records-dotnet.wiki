@@ -15,7 +15,7 @@
 * VRDR and VRDR3 Libraries
 
 # Selected Approach
-After presenting to NCHS ITB, Naphsis, Ruvos, CTE and MITRE, the preferred approach is to implement different library versions for different IG versions.
+After presenting to NCHS ITB, Naphsis, Ruvos, CTE and MITRE (March 2024), the preferred approach is to implement different library versions for different IG versions.
 * This is a fairly common pattern for releasing software​
 * The software to IG version would be 1 to 1​ and easy to understand which IG you are aligned with.
 * For maintenance, CTE will use the old repo for the STU 2.2 implementation and the new monorepo for STU 3.0​
